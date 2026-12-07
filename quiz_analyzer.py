@@ -1,22 +1,16 @@
-quiz_scores = []
-quiz = 0
+quiz = []
+for i in range(1,6):
+  score = int(input(f"Enter Quiz {i} score: "))
+  quiz.append(score)
 
-for i in range (1,6):
-    quiz = int(input(f"Enter Quiz {i} score: "))
-    quiz_scores.append(quiz)
-
-average = sum(quiz_scores) / len(quiz_scores)
-
-print("===== QUIZ SCORE REPORT =====")
-print(f"Quiz Scores: {quiz_scores}")
-print(f"Number of Quizzes: {len(quiz_scores)}")
-print(f"Total Score: {sum(quiz_scores)}")
+print("\n===== QUIZ SCORE REPORT =====")
+print(f"Quiz Scores: {quiz}")
+print(f"Number of Quizzes: {len(quiz)}")
+print(f"Total Score: {sum(quiz)}")
+average = sum(quiz)/len(quiz)
 print(f"Average Score: {average:.2f}")
-print(f"Highest Score: {max(quiz_scores)}")
-print(f"Lowest Score: {min(quiz_scores)}")
-
-original = quiz_scores.copy()
-quiz_scores.sort()
-print(f"Ascending: {quiz_scores}")
-print(f"Descending: {sorted(quiz_scores, reverse=True)}")
-print(f"Original Scores: {original}")
+print(f"Highest Score: {max(quiz)}")
+print(f"Lowest Score: {min(quiz)}")
+print(f"Ascending: {sorted(quiz)} ")
+print(f"Descending: {sorted(quiz,reverse=True)}")
+print(f"Original Scores: {quiz}")
